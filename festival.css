@@ -1,0 +1,67 @@
+body{
+    background-color: rgb(179, 205, 100);
+}
+h1{
+    font-size: 70px;
+    text-align: center;
+
+}
+div>img{
+    height:500px;
+    width:500px;
+    border-radius: 50%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    margin-left:900px;
+    border:40px solid rgb(80, 116, 53);
+    top:150px;
+    box-shadow: 10px 10px 5px grey;
+    
+
+    
+    
+}
+p{
+    font-size: 80px;
+    color: rgb(60, 15, 40);
+    margin-left: 50px;
+    font-family: 'Times New Roman', Times, serif;
+}
+.boxs{
+       width:300px;
+        background-color: #a80569;
+        border-radius: 50px;
+        margin-left:300px;
+       
+        animation: box 2s infinite ease-in-out;
+    }
+    @keyframes box{
+        0%,
+        100%{
+            transform:translateY(0);
+
+        }
+        50%
+        {
+            transform: translateY(30px);
+        }
+    }
+
+    .main {
+        width: 200px;
+        height: 60px;
+        /* background-color: #f39c12; */
+        color: rgb(116, 186, 24);
+        line-height: 60px;
+        font-weight: bold;
+        margin: 40px auto;
+        transform: translateX(-300px);
+        animation: slideIn 1.5s forwards ease-out;
+      }
+
+      @keyframes slideIn {
+        to {
+          transform: translateX(0);
+        }
+      }
